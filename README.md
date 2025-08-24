@@ -1,7 +1,6 @@
 # Face Recognition Pipeline (TensorFlow + MTCNN)
 
-Este projeto implementa um sistema de **detecção** e **reconhecimento facial**, pronto para ser utilizado como entrega de curso ou como base para projetos futuros.
-
+Este projeto implementa um sistema de **detecção** e **reconhecimento facial**
 ## Funcionalidades
 - **Detecção de faces** utilizando [MTCNN](https://github.com/ipazc/mtcnn).
 - **Classificação de faces** com TensorFlow/Keras (MobileNetV2 pré-treinada no ImageNet).
