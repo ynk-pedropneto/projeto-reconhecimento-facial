@@ -1,0 +1,6 @@
+tensorflow
+mtcnn
+opencv-python
+pillow
+numpy
+scikit-learn
